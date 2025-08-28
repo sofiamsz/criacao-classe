@@ -1,14 +1,14 @@
 {
   "name": "aula-classes",
   "version": "1.0.0",
-  "autor": "Renato Oliveira",
+  "autor": "Sofia Martins",
   "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Sofia Martins",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
